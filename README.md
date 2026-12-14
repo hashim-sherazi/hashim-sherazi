@@ -2,7 +2,7 @@
 <h3 align="center">M.Sc. Artificial Intelligence student · LLM agents · Generative AI · 5G networks</h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1A73E8&center=true&vCenter=true&width=600&lines=Building+LLM+agents+with+tool+calling;Generative+AI+for+images+and+video;Measuring+a+private+5G+campus+network;Based+in+Cottbus%2C+Germany" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1A73E8&center=true&vCenter=true&width=600&lines=Building+LLM+agents;Generative+AI+for+images+and+video;Measuring+a+private+5G+campus+network;Based+in+Cottbus%2C+Germany" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ I'm an AI master's student at **BTU Cottbus-Senftenberg** in Germany. My work si
 
 ## 🛠️ What I do
 
-- **LLMs & AI agents:** RAG pipelines, agents with tool calling, MCP servers, and systematic evaluation of new models on real tasks.
+- **LLMs & AI agents:** RAG pipelines, MCP servers, and systematic evaluation of new models on real tasks.
 - **Generative AI:** diffusion models, ComfyUI workflows and LoRA fine-tuning for consistent images and video.
 - **5G & wireless:** logging radio KPIs (RSRP, RSRQ, SINR) with a 5G modem on a Raspberry Pi, and comparing a 3D propagation simulation of the campus with real measurements.
 - **Data & engineering:** Python data pipelines, KPI dashboards, SQL, CI/CD and containers.
