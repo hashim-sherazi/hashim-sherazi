@@ -1,109 +1,122 @@
-<h1 align="center">Hi, I'm Syed Ali Hashim 👋</h1>
-<h3 align="center">M.Sc. Artificial Intelligence student · LLM agents · Generative AI · 5G networks</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=1A73E8&center=true&vCenter=true&width=600&lines=Building+LLM+agents;Generative+AI+for+images+and+video;Measuring+a+private+5G+campus+network;Based+in+Cottbus%2C+Germany" alt="Typing SVG" /></a>
+  <img src="assets/header.svg" width="100%" alt="Syed Ali Hashim · AI Engineer · LLM agents, generative video, 5G networks" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/syed-ali-hashim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hashimsherazi1214@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=hashim-sherazi&style=for-the-badge&color=1A73E8&label=Profile+views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/syed-ali-hashim"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0E1F" alt="LinkedIn" /></a>
+  <a href="mailto:hashimsherazi1214@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-22D3EE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A0E1F" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Cottbus%2C%20Germany-F472B6?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0A0E1F" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=hashim-sherazi&style=for-the-badge&color=8B5CF6&label=Profile+views" alt="Profile views" />
 </p>
 
----
+<p align="center">
+  <img src="assets/terminal.svg" width="760" alt="whoami: Syed Ali Hashim, M.Sc. AI student at BTU Cottbus-Senftenberg; focus: LLM workflows, generative image and video, 5G campus networks" />
+</p>
 
-## 💫 About me
+## 🧭 Where I work: three worlds, one engineer
 
-I'm an AI master's student at **BTU Cottbus-Senftenberg** in Germany. My work sits where **AI meets real systems**: I build LLM workflows and AI agents, work hands-on with generative image and video models, and measure and simulate a **private 5G campus network** as a research assistant.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🤖 LLMs &amp; agents</h3>
+      <ul>
+        <li>RAG pipelines over real documents</li>
+        <li>LLM automation workflows</li>
+        <li>MCP servers</li>
+        <li>Systematic evaluation of new models on real tasks</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🎬 Generative AI</h3>
+      <ul>
+        <li>Diffusion models for images and video</li>
+        <li>ComfyUI workflows</li>
+        <li>LoRA fine-tuning for consistent results</li>
+        <li>340+ delivered client projects since 2023</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">📡 5G &amp; wireless</h3>
+      <ul>
+        <li>Radio KPIs (RSRP, RSRQ, SINR) from a 5G modem on a Raspberry Pi</li>
+        <li>Measurement campaigns on a private campus network</li>
+        <li>3D propagation simulation vs. real measurements</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-## 🛠️ What I do
+## 🔭 Right now
 
-- **LLMs & AI agents:** RAG pipelines, MCP servers, and systematic evaluation of new models on real tasks.
-- **Generative AI:** diffusion models, ComfyUI workflows and LoRA fine-tuning for consistent images and video.
-- **5G & wireless:** logging radio KPIs (RSRP, RSRQ, SINR) with a 5G modem on a Raspberry Pi, and comparing a 3D propagation simulation of the campus with real measurements.
-- **Data & engineering:** Python data pipelines, KPI dashboards, SQL, CI/CD and containers.
+- 📶 Running 5G measurement campaigns and building a **3D model of our campus network** at BTU
+- 🎞️ Exploring how far **generative video** can be controlled for real-world use
+- 📚 Improving my German, from A2 towards B1
 
-## 🔭 Currently working on
+<!--
+## 🎬 Generative AI showcase
 
-- 5G measurement campaigns and a 3D simulation of our campus network at BTU
-- Deepening my work on LLM agents and generative video
+<table>
+  <tr>
+    <td><img src="assets/showcase-1.gif" width="100%" /></td>
+    <td><img src="assets/showcase-2.gif" width="100%" /></td>
+    <td><img src="assets/showcase-3.gif" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Title · tools used</sub></td>
+    <td align="center"><sub>Title · tools used</sub></td>
+    <td align="center"><sub>Title · tools used</sub></td>
+  </tr>
+</table>
+-->
 
-## 💬 Ask me about
+## 🧰 Toolbox
 
-LLM agents · RAG · generative video · 5G radio measurements · Python
+**Code & ML**
 
-## 🌍 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,pytorch,tensorflow,sklearn&theme=dark" alt="Python, C++, JavaScript, PyTorch, TensorFlow, scikit-learn" />
+</p>
 
-English (C1) · German (A2, B1 course in progress) · Urdu (native)
+**Generative AI**
 
----
+<p>
+  <img src="https://img.shields.io/badge/Stable%20Diffusion-8B5CF6?style=for-the-badge&labelColor=0A0E1F" alt="Stable Diffusion" />
+  <img src="https://img.shields.io/badge/ComfyUI-8B5CF6?style=for-the-badge&labelColor=0A0E1F" alt="ComfyUI" />
+  <img src="https://img.shields.io/badge/Midjourney-F472B6?style=for-the-badge&labelColor=0A0E1F" alt="Midjourney" />
+  <img src="https://img.shields.io/badge/Runway-F472B6?style=for-the-badge&labelColor=0A0E1F" alt="Runway" />
+  <img src="https://img.shields.io/badge/Pika-F472B6?style=for-the-badge&labelColor=0A0E1F" alt="Pika" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-22D3EE?style=for-the-badge&logo=openai&logoColor=white&labelColor=0A0E1F" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-22D3EE?style=for-the-badge&logo=huggingface&logoColor=white&labelColor=0A0E1F" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LoRA-22D3EE?style=for-the-badge&labelColor=0A0E1F" alt="LoRA" />
+</p>
 
-## 🧰 Tech stack
+**Systems, networks & 3D**
 
-**Languages**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-
-**AI & ML**<br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/ComfyUI-000000?style=flat-square" />
-<img src="https://img.shields.io/badge/LoRA-6A1B9A?style=flat-square" />
-<img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" />
-
-**Data**<br>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-
-**Networks & systems**<br>
-<img src="https://img.shields.io/badge/5G%20NR-1A73E8?style=flat-square" />
-<img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/iperf3-555555?style=flat-square" />
-
-**Tools & DevOps**<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-
----
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,raspberrypi,docker,kubernetes,git,githubactions,blender&theme=dark" alt="Linux, Raspberry Pi, Docker, Kubernetes, Git, GitHub Actions, Blender" />
+</p>
 
 ## 🚀 Featured project
 
-**[K3s GitOps Platform](https://github.com/hashim-sherazi/k3s-gitops-platform)**: a complete Kubernetes (K3s) platform with Docker, Helm and ArgoCD GitOps. Its GitHub Actions CI/CD pipeline runs tests, linting, a container build with Trivy vulnerability scanning, and end-to-end tests on a local cluster before deploying.
-
 <p align="center">
-  <a href="https://github.com/hashim-sherazi/k3s-gitops-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hashim-sherazi&repo=k3s-gitops-platform&theme=tokyonight&hide_border=true" alt="K3s GitOps Platform" /></a>
+  <a href="https://github.com/hashim-sherazi/k3s-gitops-platform">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hashim-sherazi&repo=k3s-gitops-platform&bg_color=0A0E1F&title_color=22D3EE&text_color=CBD5E1&icon_color=8B5CF6&border_color=2A3158" alt="K3s GitOps Platform" />
+  </a>
 </p>
 
----
+<p align="center"><sub>K3s platform with Docker, Helm and ArgoCD GitOps, plus a GitHub Actions pipeline: tests, linting, Trivy scan and end-to-end tests on k3d.</sub></p>
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hashim-sherazi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashim-sherazi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## 📊 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hashim-sherazi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=hashim-sherazi&show_icons=true&count_private=true&bg_color=0A0E1F&title_color=8B5CF6&text_color=CBD5E1&icon_color=22D3EE&border_color=2A3158" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashim-sherazi&layout=compact&bg_color=0A0E1F&title_color=8B5CF6&text_color=CBD5E1&border_color=2A3158" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hashim-sherazi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hashim-sherazi&bg_color=0A0E1F&color=CBD5E1&line=22D3EE&point=F472B6&area=true&area_color=8B5CF6&hide_border=true" width="95%" alt="Contribution graph" />
 </p>
 
----
-
-<p align="center"><i>Thanks for stopping by. Feel free to reach out on LinkedIn.</i></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=64748B&center=true&vCenter=true&width=520&lines=Thanks+for+stopping+by!;Open+to+AI+roles+and+thesis+collaborations+in+Germany" alt="Thanks for stopping by" />
+</p>

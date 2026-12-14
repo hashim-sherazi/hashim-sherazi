@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="316" viewBox="0 0 860 316">
+  <defs>
+    <style>
+      .t  { font: 400 15.5px Consolas, 'SFMono-Regular', 'Courier New', monospace; }
+      .p  { fill: #22D3EE; }
+      .c  { fill: #F8FAFC; }
+      .o  { fill: #A5B4FC; }
+      .k  { fill: #F472B6; }
+      .dim{ fill: #64748B; }
+      .l  { opacity: 0; animation: show 0.01s linear forwards; }
+      .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 0.9s; }
+      .l3 { animation-delay: 1.6s; } .l4 { animation-delay: 2.2s; }
+      .l5 { animation-delay: 2.9s; } .l6 { animation-delay: 3.5s; }
+      .l7 { animation-delay: 4.2s; } .l8 { animation-delay: 4.8s; }
+      .l9 { animation-delay: 5.4s; }
+      @keyframes show { to { opacity: 1; } }
+      .cur { fill: #22D3EE; animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="314" rx="14" fill="#0D1224" stroke="#2A3158"/>
+  <rect x="1" y="1" width="858" height="38" rx="14" fill="#151B3D"/>
+  <rect x="1" y="26" width="858" height="13" fill="#151B3D"/>
+  <circle cx="26" cy="20" r="6" fill="#FF5F57"/>
+  <circle cx="46" cy="20" r="6" fill="#FEBC2E"/>
+  <circle cx="66" cy="20" r="6" fill="#28C840"/>
+  <text class="t dim" x="430" y="25" text-anchor="middle">hashim@cottbus: ~</text>
+
+  <text class="t l l1" x="24" y="70"><tspan class="p">$ </tspan><tspan class="c">whoami</tspan></text>
+  <text class="t l l2" x="24" y="94"><tspan class="o">Syed Ali Hashim · M.Sc. AI student at BTU Cottbus-Senftenberg, Germany</tspan></text>
+
+  <text class="t l l3" x="24" y="128"><tspan class="p">$ </tspan><tspan class="c">cat focus.txt</tspan></text>
+  <text class="t l l4" x="24" y="152"><tspan class="o">LLM workflows &amp; RAG · generative image &amp; video · 5G campus networks</tspan></text>
+
+  <text class="t l l5" x="24" y="186"><tspan class="p">$ </tspan><tspan class="c">ls ./experience</tspan></text>
+  <text class="t l l6" x="24" y="210" xml:space="preserve"><tspan class="k">research_assistant_5g/</tspan><tspan class="o">   </tspan><tspan class="k">freelance_ai_engineer/</tspan><tspan class="o">   </tspan><tspan class="k">software_engineer/</tspan></text>
+
+  <text class="t l l7" x="24" y="244"><tspan class="p">$ </tspan><tspan class="c">echo $LANGUAGES</tspan></text>
+  <text class="t l l8" x="24" y="268"><tspan class="o">English (C1) · German (A2 → B1) · Urdu (native)</tspan></text>
+
+  <g class="l l9">
+    <text class="t p" x="24" y="292">$</text>
+    <rect class="cur" x="40" y="280" width="9" height="16"/>
+  </g>
+</svg>

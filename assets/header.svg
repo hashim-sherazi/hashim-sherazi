@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E1F"/>
+      <stop offset="1" stop-color="#161B3D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .name { font: 700 60px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: 0.5px; }
+      .role { font: 400 24px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #A5B4FC; }
+      .tag  { font: 600 16px 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font: 400 15px Consolas, 'SFMono-Regular', 'Courier New', monospace; fill: #64748B; }
+
+      .fade1 { opacity: 0; animation: up 0.9s ease-out 0.1s forwards; }
+      .fade2 { opacity: 0; animation: up 0.9s ease-out 0.45s forwards; }
+      .fade3 { opacity: 0; animation: up 0.9s ease-out 0.8s forwards; }
+      .fade4 { opacity: 0; animation: up 0.9s ease-out 1.15s forwards; }
+      @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+      .ring { fill: none; stroke: #22D3EE; stroke-width: 2.5; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ping 3s ease-out infinite; }
+      .r2 { animation-delay: 1s; } .r3 { animation-delay: 2s; }
+      @keyframes ping { 0% { opacity: 0.85; transform: scale(0.25); } 100% { opacity: 0; transform: scale(1); } }
+
+      .node { fill: #8B5CF6; animation: pulse 2.4s ease-in-out infinite; }
+      .n2 { animation-delay: 0.4s; } .n3 { animation-delay: 0.8s; } .n4 { animation-delay: 1.2s; } .n5 { animation-delay: 1.6s; } .n6 { animation-delay: 2s; }
+      @keyframes pulse { 0%, 100% { fill: #8B5CF6; } 50% { fill: #F472B6; } }
+
+      .edge { stroke: #A78BFA; stroke-opacity: 0.35; stroke-width: 1.5; stroke-dasharray: 4 6; animation: flow 1.6s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+
+      .wave { fill: none; stroke: url(#accent); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s ease-out 0.3s forwards; }
+      .wave2 { fill: none; stroke: url(#accent); stroke-opacity: 0.35; stroke-width: 2; animation: drift 6s ease-in-out infinite alternate; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-60px); } }
+
+      .bar { fill: #22D3EE; transform-box: fill-box; transform-origin: bottom; animation: level 1.8s ease-in-out infinite; }
+      .b2 { animation-delay: 0.2s; } .b3 { animation-delay: 0.4s; } .b4 { animation-delay: 0.6s; }
+      @keyframes level { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+
+      .cursor { fill: #22D3EE; animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="960" cy="150" r="190" fill="url(#glow)"/>
+
+    <!-- neural network (generative AI) -->
+    <g>
+      <line class="edge" x1="820" y1="90"  x2="900" y2="60"/>
+      <line class="edge" x1="820" y1="90"  x2="900" y2="130"/>
+      <line class="edge" x1="820" y1="170" x2="900" y2="130"/>
+      <line class="edge" x1="820" y1="170" x2="900" y2="200"/>
+      <line class="edge" x1="900" y1="60"  x2="960" y2="150"/>
+      <line class="edge" x1="900" y1="130" x2="960" y2="150"/>
+      <line class="edge" x1="900" y1="200" x2="960" y2="150"/>
+      <circle class="node"    cx="820" cy="90"  r="7"/>
+      <circle class="node n2" cx="820" cy="170" r="7"/>
+      <circle class="node n3" cx="900" cy="60"  r="7"/>
+      <circle class="node n4" cx="900" cy="130" r="7"/>
+      <circle class="node n5" cx="900" cy="200" r="7"/>
+    </g>
+
+    <!-- 5G cell: pulsing rings from the antenna -->
+    <circle class="ring"    cx="960" cy="150" r="150"/>
+    <circle class="ring r2" cx="960" cy="150" r="150"/>
+    <circle class="ring r3" cx="960" cy="150" r="150"/>
+    <circle cx="960" cy="150" r="11" fill="#22D3EE"/>
+    <circle cx="960" cy="150" r="5" fill="#0A0E1F"/>
+
+    <!-- signal strength bars -->
+    <g transform="translate(1080 112)">
+      <rect class="bar"    x="0"  y="36" width="12" height="14" rx="2"/>
+      <rect class="bar b2" x="18" y="24" width="12" height="26" rx="2"/>
+      <rect class="bar b3" x="36" y="12" width="12" height="38" rx="2"/>
+      <rect class="bar b4" x="54" y="0"  width="12" height="50" rx="2"/>
+      <text class="mono" x="-2" y="76">5G NR</text>
+    </g>
+
+    <!-- text -->
+    <text class="mono fade1" x="64" y="72">~/hashim-sherazi $ whoami</text>
+    <rect class="cursor" x="282" y="58" width="9" height="18"/>
+    <text class="name fade2" x="62" y="146">Syed Ali Hashim</text>
+    <text class="role fade3" x="64" y="186">AI Engineer · M.Sc. Artificial Intelligence · Germany</text>
+
+    <g class="fade4">
+      <rect x="64"  y="214" width="126" height="34" rx="17" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6"/>
+      <text class="tag" x="127" y="236" text-anchor="middle" fill="#C4B5FD">LLM agents</text>
+      <rect x="202" y="214" width="170" height="34" rx="17" fill="#F472B6" fill-opacity="0.12" stroke="#F472B6"/>
+      <text class="tag" x="287" y="236" text-anchor="middle" fill="#FBCFE8">Generative video</text>
+      <rect x="384" y="214" width="148" height="34" rx="17" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE"/>
+      <text class="tag" x="458" y="236" text-anchor="middle" fill="#A5F3FC">5G networks</text>
+    </g>
+
+    <!-- waveform -->
+    <path class="wave2" d="M0 292 C 100 270, 200 314, 300 292 S 500 270, 600 292 S 800 314, 900 292 S 1100 270, 1260 292"/>
+    <path class="wave" d="M0 296 C 100 276, 200 316, 300 296 S 500 276, 600 296 S 800 316, 900 296 S 1100 276, 1200 296"/>
+  </g>
+</svg>
