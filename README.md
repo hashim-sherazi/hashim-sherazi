@@ -79,6 +79,16 @@ English (C1) · German (A2, B1 course in progress) · Urdu (native)
 
 ---
 
+## 🚀 Featured project
+
+**[K3s GitOps Platform](https://github.com/hashim-sherazi/k3s-gitops-platform)**: a complete Kubernetes (K3s) platform with Docker, Helm and ArgoCD GitOps. Its GitHub Actions CI/CD pipeline runs tests, linting, a container build with Trivy vulnerability scanning, and end-to-end tests on a local cluster before deploying.
+
+<p align="center">
+  <a href="https://github.com/hashim-sherazi/k3s-gitops-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hashim-sherazi&repo=k3s-gitops-platform&theme=tokyonight&hide_border=true" alt="K3s GitOps Platform" /></a>
+</p>
+
+---
+
 ## 📊 GitHub stats
 
 <p align="center">
